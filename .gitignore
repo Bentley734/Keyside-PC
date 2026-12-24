@@ -1,0 +1,15 @@
+build/
+obj/
+__pycache__/
+*.obj
+*.dll
+*.exe
+*.asi
+*.lib
+*.pdb
+*.exp
+*.log
+*.zip
+*.generated.luau
+*.user
+.vs/

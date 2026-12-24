@@ -1,0 +1,195 @@
+{
+  "homes": [
+    {
+      "id": "rockridge_flat",
+      "name": "The Tenth Avenue Flat",
+      "area": "Rockridge",
+      "kind": "Apartment",
+      "price": 9750,
+      "x": -1000.5, "y": 1070.82, "z": 6.2,
+      "inside": { "x": -997.06, "y": 1076.07, "z": 6.01 }
+    },
+    {
+      "id": "formosa",
+      "name": "Formosa Cottage",
+      "area": "Hamlet",
+      "kind": "Cottage",
+      "price": 22500,
+      "x": -2667.59, "y": -3227.44, "z": 7.18,
+      "inside": { "x": -2662.5, "y": -3224.53, "z": 7.05 }
+    },
+    {
+      "id": "third_avenue",
+      "name": "Third Avenue Bungalow",
+      "area": "Southside",
+      "kind": "Bungalow",
+      "price": 36500,
+      "x": -1874.71, "y": -2073.32, "z": 5.96,
+      "inside": { "x": -1867.64, "y": -2068.43, "z": 5.83 }
+    },
+    {
+      "id": "perle",
+      "name": "Maison Perle",
+      "area": "La Perle",
+      "kind": "House",
+      "price": 52000,
+      "x": -778.17, "y": 1471.11, "z": 4.08,
+      "inside": { "x": -774.57, "y": 1473.81, "z": 3.9 }
+    },
+    {
+      "id": "seventh_avenue",
+      "name": "Seventh Avenue Palms",
+      "area": "Salton",
+      "kind": "House",
+      "price": 68000,
+      "x": -1354.4, "y": -729.71, "z": 3.87,
+      "inside": { "x": -1348.29, "y": -728.95, "z": 3.74 }
+    },
+    {
+      "id": "key_lento",
+      "name": "Jason's House",
+      "area": "Key Lento",
+      "kind": "Stilt house",
+      "price": 1,
+      "x": -2350.03, "y": -5536.56, "z": 7.11,
+      "inside": { "x": -2350.42, "y": -5528.69, "z": 6.80 }
+    },
+    {
+      "id": "tallaloko",
+      "name": "Kingfisher Cabin",
+      "area": "East Lummox County",
+      "kind": "Cabin",
+      "price": 87000,
+      "x": -1957.87, "y": 7045.97, "z": 44.92,
+      "inside": { "x": -1957.3, "y": 7041, "z": 44.79 }
+    },
+    {
+      "id": "grace_avenue",
+      "name": "Grace Avenue Oaks",
+      "area": "Belville",
+      "kind": "House",
+      "price": 112000,
+      "x": -1444.2, "y": 2988.01, "z": 15.37,
+      "inside": { "x": -1450.05, "y": 2989.81, "z": 15.24 }
+    },
+    {
+      "id": "reservoir",
+      "name": "Reservoir Place",
+      "area": "Ambrosia",
+      "kind": "House",
+      "price": 143500,
+      "x": -2583.77, "y": 4245.04, "z": 23.34,
+      "inside": { "x": -2577.11, "y": 4245.03, "z": 23.21 }
+    },
+    {
+      "id": "mamey_circle",
+      "name": "Mamey Circle Villa",
+      "area": "Waning Sands",
+      "kind": "Villa",
+      "price": 278000,
+      "x": -14.12, "y": 3508.16, "z": 3.81,
+      "inside": { "x": -8.22, "y": 3512.74, "z": 3.68 }
+    },
+    {
+      "id": "leaf_links",
+      "name": "Leaf Links Manor",
+      "area": "Leaf Links",
+      "kind": "Mansion",
+      "price": 458000,
+      "x": 537.49, "y": 2286.76, "z": 4.4,
+      "inside": { "x": 540.23, "y": 2212.95, "z": 4.52 }
+    },
+    {
+      "id": "ravella",
+      "name": "Ravella Estate",
+      "area": "Capri",
+      "kind": "Mansion",
+      "price": 625000,
+      "x": -6660.3, "y": -262.84, "z": 5.75,
+      "inside": { "x": -6655.22, "y": -255.16, "z": 5.43 }
+    },
+    {
+      "id": "star_island",
+      "name": "Star Island Estate",
+      "area": "Starfish Island",
+      "kind": "Mansion",
+      "price": 945000,
+      "x": 593.29, "y": 377.83, "z": 4.9,
+      "inside": { "x": 584.62, "y": 371.97, "z": 4.27 }
+    }
+  ],
+  "hotels": [
+    {
+      "id": "starlet",
+      "name": "Starlet Motel",
+      "area": "Gellhorn",
+      "x": -5325.84, "y": 3442.99, "z": 66.95
+    },
+    {
+      "id": "easy_inn",
+      "name": "Easy Inn",
+      "area": "Port Gellhorn",
+      "x": -6104.92, "y": 4371.57, "z": 16.5
+    },
+    {
+      "id": "big_day",
+      "name": "Big Day Motel",
+      "area": "Ambrosia",
+      "x": -2787.01, "y": 4519.95, "z": 24.02
+    },
+    {
+      "id": "grayson",
+      "name": "Grayson Motel",
+      "area": "Moreau",
+      "x": -4238.1, "y": 7346.39, "z": 50.71
+    },
+    {
+      "id": "sweetbay",
+      "name": "Sweetbay Inn",
+      "area": "Capri",
+      "x": -6821.59, "y": 136.44, "z": 12.23
+    },
+    {
+      "id": "plaza_island",
+      "name": "Plaza Island Motel",
+      "area": "Watson Bay",
+      "x": -5151.7, "y": -3123.35, "z": 3.94
+    },
+    {
+      "id": "manatee",
+      "name": "Manatee Motel",
+      "area": "Grassrivers",
+      "x": -3027.87, "y": -4114, "z": 2.98
+    },
+    {
+      "id": "sunrise",
+      "name": "Sunrise Motel",
+      "area": "Tequesta",
+      "x": -947.48, "y": -930.56, "z": 3.46
+    },
+    {
+      "id": "snoozing",
+      "name": "Snoozing Manatee",
+      "area": "Ocean Beach",
+      "x": 1823.1, "y": 107.9, "z": 3.74
+    },
+    {
+      "id": "sunlite",
+      "name": "Sunlite Motel",
+      "area": "Ocean Beach",
+      "x": 1914.7, "y": 415.59, "z": 7.3
+    },
+    {
+      "id": "y_hotel",
+      "name": "Y Hotel",
+      "area": "Washington Beach",
+      "x": 1960.42, "y": 1572.08, "z": 5
+    },
+    {
+      "id": "high_tide",
+      "name": "High Tide Hotel",
+      "area": "Washington Beach",
+      "x": 1930.18, "y": 1866.92, "z": 7.22
+    }
+  ]
+}
